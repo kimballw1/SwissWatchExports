@@ -29,6 +29,8 @@ While on the surface this explanation seems sufficient, the real story, like mos
 
 The status story turns out to be about half right. Watches did get much more expensive, in every category. But the shift toward expensive watches comes more from the cheap end shrinking and less from the top growing. Rising top incomes go with more watch imports at every price point, not mainly the expensive ones. And I can’t find gold in the prices at all.
 
+An interactive version of the data, with a globe of where the watches go, is [here](https://kimballw1.github.io/SwissWatchExports/interactive/).
+
 ## The data
 
 The primary source I use is the monthly export statistics of the Swiss customs office [@bazg]. Each row is a tariff line, a destination country and a month, with the number of pieces and the declared value in francs, from January 2000 to September 2026. For anything annual I stop at 2025, the last full year.
