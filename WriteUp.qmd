@@ -36,11 +36,13 @@ The primary source I use is the monthly export statistics of the Swiss customs o
 Wristwatches sit under two headings. 9101 is watches with a case of precious metal, and 9102 is everything else, which is mostly steel. Within each heading some lines are quartz (battery powered) and some are mechanical. That gives four groups, which I use throughout:
 
 | Group | Share of pieces, 2025 | Share of value, 2025 | Average export value, 2025 |
-|------------------|------------------|------------------|------------------|
+|----|----|----|----|
 | Precious mechanical | 2% | 34% | CHF 29,100 |
 | Precious quartz | 1% | 5% | CHF 12,100 |
 | Steel mechanical | 34% | 52% | CHF 2,560 |
 | Steel quartz | 64% | 9% | CHF 244 |
+
+: Swiss watch exports by group, 2025
 
 Two things about these numbers matter for everything below.
 
@@ -86,6 +88,8 @@ Volume is the change in the number of watches. Price is the change in unit value
 | 2012 to 2025 | +0.19 | −0.69  | +0.63 | +0.25 |
 | 2000 to 2025 | +0.97 | −0.71  | +0.96 | +0.71 |
 
+: Change in Swiss watch export value split into volume, price and mix (log points)
+
 I look at two windows. Over the full period, 2000 to 2025, export value grew while volume fell. But that hides two different stories, so I also split it at 2012, the last year Switzerland shipped as many watches as in 2000. Before 2012, the number of watches held steady and value doubled, mostly because the mix shifted toward mechanical watches. After 2012, the number of watches halved and value grew only 21%, held up by higher prices within each category.
 
 ![](output/figures/decomposition_waterfall.png)
@@ -107,6 +111,8 @@ As we've seen, the mix term has grown over the past two decades, which represent
 | All lines            | +0.19 | −0.69  | +0.63 | +0.25 |
 | Without steel quartz | +0.28 | −0.28  | +0.66 | −0.09 |
 | Mechanical only      | +0.31 | −0.28  | +0.67 | −0.08 |
+
+: Decomposition with and without steel quartz, 2012 to 2025 (log points)
 
 Without steel quartz the mix effect is gone, and it is slightly negative. Among all the other watches, exports moved a little down-market. Steel mechanical went from 44% to 52% of total value while precious-metal watches stayed at about 39%.
 
@@ -164,15 +170,15 @@ Since everything is in logs, the coefficients are elasticities. In column 4, a 1
 
 The stars are misleading if you read them one row at a time. Steel quartz is significant at 5% and precious mechanical is not significant at all, so it is tempting to say the effect lives at the cheap end. But the two estimates are 0.81 and 0.83. What differs is the standard error, 0.31 against 0.67, because steel quartz has far more shipments and a steadier series. When I test the differences directly, none is close to significant. The gaps from steel quartz are 0.02, 0.00 and 0.96, with standard errors of 0.58, 0.26 and 0.72.
 
-So top-end income seems to raise demand for Swiss watches across the board, with no premium for the expensive groups.
+So higher top-end income goes with more demand for Swiss watches across the board, with no premium for the expensive groups.
 
 Three checks, with the tables in the appendix:
 
-- Splitting value into pieces and unit value, the effect comes through pieces. Countries where the top share rises import more watches, not pricier ones.
+- Splitting value into pieces and unit value, the relationship comes through pieces. Countries where the top share rises import more watches, not pricier ones.
 - Dropping Hong Kong, Singapore and the UAE, which re-export much of what they import, shrinks every estimate and leaves only steel mechanical significant, at the 10% level.
 - Stock markets add little in the annual data. In monthly data, a 12-month rise in the stock market predicts export growth for the two quartz groups, with an elasticity of about 0.14. Once I add country-by-year fixed effects, none of the four groups is distinguishable from zero.
 
-I hold all of this loosely. Top income shares move slowly. A typical country's share varies by only about 8% around its own average over the 25 years. The quality of the underlying data varies a lot by country. And there are 22 countries, 15 once I need a stock index. What I'm fairly confident about is that there is no gradient across the groups. I'm much less confident about the size of the effect.
+I hold all of this loosely. Top income shares move slowly. A typical country's share varies by only about 8% around its own average over the 25 years. The quality of the underlying data varies a lot by country. And there are 22 countries, 15 once I need a stock index. What I'm fairly confident about is that there is no gradient across the groups. I'm much less confident about the size of the relationship.
 
 ## Gold
 
