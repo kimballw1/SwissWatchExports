@@ -152,7 +152,7 @@ price_index <- decomp |>
 
 price_index_chart <- price_index |>
   pivot_longer(c(watch_prices, swiss_cpi), names_to = "series", values_to = "index") |>
-  mutate(series = if_else(series == "watch_prices", "Swiss watch prices (same watch)", "Swiss CPI")) |>
+  mutate(series = if_else(series == "watch_prices", "Swiss watch prices (category mix held fixed)", "Swiss CPI")) |>
   ggplot(aes(x = year, y = index, color = series)) +
   geom_line(linewidth = 1) +
   labs(
